@@ -1,0 +1,16 @@
+#include<iostream>
+using namespace std;
+int main()
+{float a,b,c,sum,avg;
+cout<<"Enter a";
+cin>> a;
+cout<< "Enter b";
+cin>> b;
+cout<<"Enter c";
+cin>> c;
+sum= a+b+c;
+avg= sum/3;
+cout<< "sum is:"<< sum<<endl;
+cout<< "avg is:"<< avg<<endl;
+return 0;
+}
